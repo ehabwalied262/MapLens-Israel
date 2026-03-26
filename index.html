@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title>الخريطة الاستراتيجية — المدن الإسرائيلية</title>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;900&family=Share+Tech+Mono&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="gbg"></div>
+
+<header class="hdr">
+  <div>
+    <div class="h-ar">الخريطة الاستراتيجية الإسرائيلية</div>
+    <div class="h-en">ISRAEL STRATEGIC INTEL MAP · 2025 · 23 CITIES</div>
+  </div>
+  <div class="live"><div class="ld"></div><div class="lt">INTEL ACTIVE</div></div>
+</header>
+
+<div class="fbar">
+  <button class="fb on" onclick="sf('all',this)">⊕ الكل</button>
+  <button class="fb fn" onclick="sf('nuclear',this)">☢ نووي</button>
+  <button class="fb fm" onclick="sf('military',this)">⚡ عسكري</button>
+  <button class="fb fe" onclick="sf('economic',this)">◈ اقتصادي</button>
+  <button class="fb fs" onclick="sf('strategic',this)">◎ استراتيجي</button>
+</div>
+
+<!-- CITY QUICK TOOLBAR -->
+<div class="ctybar" id="ctybar"></div>
+
+<div class="map" id="map">
+  <div class="sw" id="sw">
+    <svg viewBox="0 0 272 544" fill="none" xmlns="http://www.w3.org/2000/svg" style="position:absolute;inset:0;width:100%;height:100%">
+      <path d="M136,15 L148,23 L160,34 L172,44 L176,57 L171,73 L181,90 L183,108 L177,127 L186,146 L190,168 L186,191 L195,218 L190,245 L180,272 L169,297 L159,321 L154,344 L149,367 L142,394 L137,418 L129,439 L121,457 L114,473 L108,486 L111,496 L105,507 L102,518 L105,528 L99,537 L96,546 L99,555 L95,562 L92,569 L89,563 L86,554 L89,543 L86,532 L89,521 L86,509 L88,497 L83,484 L78,471 L82,456 L77,440 L72,423 L67,404 L71,385 L66,365 L61,344 L56,322 L60,297 L65,271 L67,244 L64,217 L69,191 L74,165 L79,139 L84,120 L81,100 L86,82 L90,63 L86,45 L92,32 L101,21 L114,11 Z"
+        fill="rgba(0,255,100,0.025)" stroke="rgba(0,255,100,0.25)" stroke-width="1.2" stroke-linejoin="round"/>
+      <ellipse cx="174" cy="285" rx="8" ry="17" fill="rgba(0,80,200,0.06)" stroke="rgba(0,100,200,0.15)" stroke-width="0.7"/>
+      <text x="184" y="288" fill="rgba(0,100,200,0.22)" font-size="5.5" font-family="Cairo">البحر الميت</text>
+      <text x="242" y="32" fill="rgba(0,255,100,0.2)" font-size="8" font-family="Share Tech Mono">N↑</text>
+      <text x="12" y="160" fill="rgba(0,80,200,0.18)" font-size="5.5" font-family="Cairo" transform="rotate(-90,12,160)">المتوسط</text>
+    </svg>
+  </div>
+</div>
+
+<!-- DESKTOP SIDE PANEL -->
+<div class="sp" id="sp">
+  <button class="pcl" onclick="cp()">✕</button>
+  <div class="pc" id="spc"></div>
+</div>
+
+<!-- MOBILE BOTTOM SHEET -->
+<div class="bs" id="bs">
+  <div class="bsh" id="bsh"></div>
+  <div class="pc" id="bsc"></div>
+</div>
+
+<div class="ov" id="ov" onclick="cp()"></div>
+
+<div class="leg">
+  <div class="lgt">CATEGORY</div>
+  <div class="lgr"><span>☢</span> نووي</div>
+  <div class="lgr"><span>⚡</span> عسكري</div>
+  <div class="lgr"><span>◈</span> اقتصادي</div>
+  <div class="lgr"><span>◎</span> استراتيجي</div>
+</div>
+
+<div class="cbox" id="cbox"></div>
+
+<!-- ملفات البيانات -->
+<script src="data/nuclear-cities.js"></script>
+<script src="data/military-cities.js"></script>
+<script src="data/economic-cities.js"></script>
+<script src="data/strategic-cities.js"></script>
+<script src="data/index.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
